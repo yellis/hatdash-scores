@@ -1,5 +1,5 @@
 {
- "updated": null,
+ "updated": "2026-12-17T22:02:47.715Z",
  "mode": "hosted",
  "engineVersion": 1,
  "limits": {
@@ -16,7 +16,23 @@
   "2026-12-16": 188502589,
   "2026-12-17": 1541254637
  },
- "top": {},
+ "top": {
+  "relaxed": [
+   {
+    "user": "yaakov",
+    "link": "https://stackoverflow.com/users/51",
+    "score": 128,
+    "seconds": 12.07,
+    "jumps": 5,
+    "at": "2026-12-17T22:02:47.715Z",
+    "id": "3dc2a7565bbe11d7",
+    "code": "HD1:3pafck:724:128:0:relaxed:262J5j48J8j33J8j80J20j67J20j2j",
+    "hats": [
+     "festive-bobble-hat"
+    ]
+   }
+  ]
+ },
  "daily": {},
  "whiteHats": []
 }
