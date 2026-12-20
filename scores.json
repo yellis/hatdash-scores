@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:14:15.466Z",
+ "updated": "2026-12-20T19:38:36.973Z",
  "mode": "hosted",
  "engineVersion": 1,
  "limits": {
@@ -30,6 +30,22 @@
     "code": "HD1:mpordd:4896:1786:0:relaxed:254J22j34J22j50J13j35J13j39J20j49J19j89J25j74J32j83J21j24J31j139J19j51J21j52J14j49J15j50J24j53J19j48J19j22J35J0j37J21j47J15j47J18j76J20j76J14j48J29j72J23j19J16j24J18j25J17j31J24j25F13J17j41J8j37J26j31J20j57J21j26J5S10j49F14J15j32J25j24J13j29J17j37J25j32J16j21J33j29J14j25J25j27J22j27J18j31J15j26J30j24J21j28J20j20J13j23J17j24J17j27J26j30J11j34J17j30J18j33J17j54J18j56J13j49J24j121J13j163J11j143J16j29J15j32J17j28J31j37J14j",
     "hats": [
      "moonlit-nightcap",
+     "festive-bobble-hat"
+    ]
+   }
+  ],
+  "relaxed@touch": [
+   {
+    "user": "Yellis",
+    "score": 527,
+    "seconds": 41.82,
+    "jumps": 27,
+    "at": "2026-12-20T19:38:36.973Z",
+    "touch": true,
+    "id": "92f61d2f138119c6",
+    "code": "HD1:mdrmf4:2509:527:1:relaxed:260J7j82J9j42J10j43J17j27J11j42J17j43J23j72J21j60J18j66J12j27J12j23J22j30J13j41J15j56J18j122J9j88J9j133J5j105J8j53J26j30J12j61J19j169J11j180J22j122J19j47J19j48J5j24J10j",
+    "hats": [
+     "thumb-runner-phone-hat",
      "festive-bobble-hat"
     ]
    }
