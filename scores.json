@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:38:36.973Z",
+ "updated": "2026-12-20T20:09:52.048Z",
  "mode": "hosted",
  "engineVersion": 1,
  "limits": {
@@ -32,9 +32,7 @@
      "moonlit-nightcap",
      "festive-bobble-hat"
     ]
-   }
-  ],
-  "relaxed@touch": [
+   },
    {
     "user": "Yellis",
     "score": 527,
