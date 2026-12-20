@@ -11,6 +11,7 @@
  "tokens": true,
  "rankedDefault": true,
  "links": true,
+ "edit": true,
  "notice": null,
  "dailySeeds": {
   "2026-12-19": 2801338709,
