@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:11:38.344Z",
+ "updated": "2026-12-22T21:09:51.358Z",
  "mode": "hosted",
  "engineVersion": 1,
  "limits": {
@@ -115,6 +115,18 @@
     "code": "HD1:io7w57:2946:641:1:relaxed:258J6j54J11j53J5j95J17j53J12j54J19j5j61J4j85J6j43J7j71J7j56J17j66J14j51J26j24J14j81J16j43J10j25J6j77J14j70J15j29J26j20J8j22J8j8J3j29J9j9j57J16j75J7j89J6j54J9j52J6j66J7j70J6j62J8j61J8j47J9j47J9j35J8j39J13j53J3F4j56J11j42J10j31J6j47J18j35J10j29J",
     "hats": [
      "thumb-runner-phone-hat",
+     "festive-bobble-hat"
+    ]
+   },
+   {
+    "user": "rene",
+    "score": 371,
+    "seconds": 32.22,
+    "jumps": 23,
+    "at": "2026-12-22T21:09:51.358Z",
+    "id": "f542a29974189d13",
+    "code": "HD1:ypy5nd:1933:371:0:relaxed:254J13j67J13j36J9j30J12j89J12j61J17j11j100J22j72J25j36J14j27J18j54J14j43J13j27J12j63J14j38J18j50J22j81J17j71J22j78J18j53J18j42J30j55J16j56J20j48J",
+    "hats": [
      "festive-bobble-hat"
     ]
    }
