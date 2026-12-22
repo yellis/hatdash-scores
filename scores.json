@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:09:51.358Z",
+ "updated": "2026-12-22T21:22:40.526Z",
  "mode": "hosted",
  "engineVersion": 1,
  "limits": {
@@ -91,6 +91,21 @@
     ]
    },
    {
+    "user": "Tink",
+    "score": 731,
+    "seconds": 56.65,
+    "jumps": 49,
+    "at": "2026-12-22T21:22:40.526Z",
+    "touch": true,
+    "id": "2e45ddd84f19a3fd",
+    "code": "HD1:1bsmon2:3399:731:1:relaxed:78J3D51J5D22d41J4D41d15J4j85J8j72J12j51J22j44J11j99J18j27J20j44J8j43J10j40J11j49J8j6J5j4J5j71J8j29J6j5J4j8j78J7j44J6j40J5j10j70J4j11j58J9j77J5j10j37J8j66J4D17d47J20j55J7D19d63J4D31d30J5j53J6j71J7j35J5D21d30J4D20d54J6j57J5j42J5j12j7j50J17j54J16j43J8j58J17j46J7j59J8j49J9j10j7j44J6j53J11j54J9j11j46J17j35J8j132J10j53J7j59J",
+    "hats": [
+     "moonlit-nightcap",
+     "thumb-runner-phone-hat",
+     "festive-bobble-hat"
+    ]
+   },
+   {
     "user": "Gus",
     "score": 693,
     "seconds": 51.77,
@@ -99,20 +114,6 @@
     "touch": true,
     "id": "6f8b7aca08637578",
     "code": "HD1:1j5391y:3106:693:1:relaxed:251J26j16J31j52J12j86J7j54J9j65J24j62J29j61J11j46J28j52J28j60J12j74J11j72J10j54J18j54J18j8J7D8j0d11J8j97J12j77J19j9J3D5j0d50J14j111J10j6J2D4j0d39J11j67J7j115J12j57J7j188J132J71J14j7j199J14j43J22j79J16j36J6j73J10j26J7j51J",
-    "hats": [
-     "thumb-runner-phone-hat",
-     "festive-bobble-hat"
-    ]
-   },
-   {
-    "user": "Tink",
-    "score": 641,
-    "seconds": 49.1,
-    "jumps": 40,
-    "at": "2026-12-22T14:55:22.199Z",
-    "touch": true,
-    "id": "2c70cbd3568160ca",
-    "code": "HD1:io7w57:2946:641:1:relaxed:258J6j54J11j53J5j95J17j53J12j54J19j5j61J4j85J6j43J7j71J7j56J17j66J14j51J26j24J14j81J16j43J10j25J6j77J14j70J15j29J26j20J8j22J8j8J3j29J9j9j57J16j75J7j89J6j54J9j52J6j66J7j70J6j62J8j61J8j47J9j47J9j35J8j39J13j53J3F4j56J11j42J10j31J6j47J18j35J10j29J",
     "hats": [
      "thumb-runner-phone-hat",
      "festive-bobble-hat"
