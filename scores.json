@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:55:22.199Z",
+ "updated": "2026-12-22T15:06:54.655Z",
  "mode": "hosted",
  "engineVersion": 1,
  "limits": {
@@ -48,13 +48,13 @@
    },
    {
     "user": "Gus",
-    "score": 498,
-    "seconds": 40.92,
-    "jumps": 34,
-    "at": "2026-12-22T14:23:50.503Z",
+    "score": 596,
+    "seconds": 44.48,
+    "jumps": 33,
+    "at": "2026-12-22T15:06:54.655Z",
     "touch": true,
-    "id": "63b6290b4da731db",
-    "code": "HD1:1d0ihw0:2455:498:1:relaxed:249J55J69J31j25J68J27j45J20j102J23j64J18j83J27j9J16j44J13j30J9j26J13j64J26j58J26j21J10j66J12j29J8j30J8j46J8j30J6j33J12j86J3D72J9j62J25j20J78J26j25J19j38J66J77J28j12J18j98J23j28J20j41J11j",
+    "id": "0a00d760ef57ac5d",
+    "code": "HD1:p9bab5:2669:596:1:relaxed:257J27j39J17j45J7j57J9j49J23j28J95J12j91J10j52J17j64J14j69J13j53J2D30d42J26j116J46J13j41J10j54J68J3D63J21j30J85J4D14d53J10j173J11j24J10j26J9j71J12j34J14j7j49J21j39J28j39J25j100J70J34j33J14j41J5D",
     "hats": [
      "thumb-runner-phone-hat",
      "festive-bobble-hat"
