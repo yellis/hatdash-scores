@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:34:07.917Z",
+ "updated": "2026-12-23T13:36:38.340Z",
  "mode": "hosted",
  "engineVersion": 1,
  "limits": {
@@ -191,6 +191,23 @@
      "id": "6f8b7aca08637578",
      "hats": [
       "thumb-runner-phone-hat",
+      "festive-bobble-hat"
+     ]
+    }
+   ]
+  },
+  "2026-12-23": {
+   "classic": [
+    {
+     "user": "dan1st",
+     "link": "https://stackoverflow.com/users/10871900",
+     "score": 56,
+     "seconds": 5.87,
+     "jumps": 4,
+     "at": "2026-12-23T13:36:38.340Z",
+     "id": "40af0dc5578388ff",
+     "code": "HD1:1msk2ah:352:56:0::1J4j51J4j44J5j156J19j42J25j",
+     "hats": [
       "festive-bobble-hat"
      ]
     }
