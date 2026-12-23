@@ -2,12 +2,12 @@
  "on": true,
  "since": "2026-12-22",
  "total": {
-  "games": 35,
-  "jumps": 640
+  "games": 41,
+  "jumps": 876
  },
  "day": "2026-12-23",
  "today": {
-  "games": 3,
-  "jumps": 47
+  "games": 9,
+  "jumps": 283
  }
 }
