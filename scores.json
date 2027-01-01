@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:36:38.340Z",
+ "updated": "2027-01-01T01:30:48.048Z",
  "mode": "hosted",
  "engineVersion": 1,
  "limits": {
@@ -90,6 +90,22 @@
     "hats": [
      "thumb-runner-phone-hat",
      "moonlit-nightcap",
+     "festive-bobble-hat"
+    ]
+   },
+   {
+    "user": "Ben Reiniger",
+    "link": "https://datascience.stackexchange.com/users/55122",
+    "score": 1066,
+    "seconds": 74.82,
+    "jumps": 60,
+    "at": "2027-01-01T01:30:48.048Z",
+    "touch": true,
+    "id": "5b698943a4fc0260",
+    "code": "HD1:vz04kr:4489:1066:1:relaxed:254J6j58J7j77J6j51J7j85J6j19j73J22j17J25j31J14j83J27j58J14j34J11j24J12j70J15j32J16j66J17j66J21j57J16j59J22j56J19j54J17j55J11j121J8j69J4D24d97J22j157J12j24J7j28J8j38J8j62J10j207J12j129J9j26J8j54J10j46J19j43J15j41J11j102J7j31J9j25J9j35J10j25J8j118J23j36J6j58J9j50J9j117J7j35J7j57J21j45J9j31J8j31J10j36J1j71J7j43J3j42J7j27J7j37J5j36J5j75J12j42J7j51J4j",
+    "hats": [
+     "moonlit-nightcap",
+     "thumb-runner-phone-hat",
      "festive-bobble-hat"
     ]
    },
@@ -206,7 +222,6 @@
      "jumps": 4,
      "at": "2026-12-23T13:36:38.340Z",
      "id": "40af0dc5578388ff",
-     "code": "HD1:1msk2ah:352:56:0::1J4j51J4j44J5j156J19j42J25j",
      "hats": [
       "festive-bobble-hat"
      ]
